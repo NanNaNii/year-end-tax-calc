@@ -1,0 +1,14 @@
+# 연말정산 계산기 — 검색 로봇 안내
+# 배포 주소: https://nannanii.github.io/year-end-tax-calc/
+
+User-agent: *
+Allow: /
+
+# 구글 애드센스 광고 크롤러 (광고 게재를 위해 필요)
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://nannanii.github.io/year-end-tax-calc/sitemap.xml
